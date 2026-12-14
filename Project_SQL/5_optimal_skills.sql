@@ -41,8 +41,8 @@ SELECT
 FROM
     skills_demand
 INNER JOIN average_salary ON skills_demand.skill_id = average_salary.skill_id
-ORDER BY job_demand_count DESC, 
-         avg_salary DESC
+ORDER BY avg_salary DESC,
+        job_demand_count DESC         
 LIMIT 25
 
 --rewriting the same query
